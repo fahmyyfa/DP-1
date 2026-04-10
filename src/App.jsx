@@ -7,7 +7,7 @@ import "@react-pdf-viewer/core/lib/styles/index.css";
 import "@react-pdf-viewer/default-layout/lib/styles/index.css";
 
 const App = () => {
-  const GOOGLE_API_KEY = "AIzaSyC8lY0U3hsf20GIXxKMyPvkmdtEryDUVHM";
+  const GOOGLE_API_KEY = import.meta.env.VITE_GOOGLE_API_KEY;
   const fileId = "1ewNhvYGoxFjso9puvNEKWY0a41lAOUaZ";
 
   const pdfUrl = `https://www.googleapis.com/drive/v3/files/${fileId}?alt=media&key=${GOOGLE_API_KEY}`;
